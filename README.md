@@ -30,6 +30,16 @@ Python Notepad provides a simple interface for creating, editing, formatting and
 - Horizontal and Vertical scrollbars
 - Live status bar
 - Custom application icon
+## Screenshots
+
+### Light Theme
+![Light Theme](screenshots/light-theme.png)
+
+### Dark Theme
+![Dark Theme](screenshots/dark-theme.png)
+
+### Text Formatting
+![Formatting](screenshots/formatting.png)
 
 ## Technologies Used
 
